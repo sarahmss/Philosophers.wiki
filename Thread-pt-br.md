@@ -17,5 +17,9 @@ se o thread depende de outro para ser executado a velocidade independe do parale
  * Semaforo: é basicamente a indicação de que um recurso esta sendo utilizado, geralmente se utiliza semaforos em situações na qual um programa tem muitas threads funcionando mas possui algum recurso que so pode ser utilizado por uma thread por vez. 
 
 Thread safe: codigo que funciona independe de existirem muitos threads sendo executados simultaneamente.
- 
+
+ * Deadlock: quando dois processos tentam acessar o mesmo recurso -> um processo bloqueia o outro enquanto espera a liberação do recurso
+
+ * Starvation: quando uma thread espera a resposta de outra que pode ter sido bloqueada
+
 
