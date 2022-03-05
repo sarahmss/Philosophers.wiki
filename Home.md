@@ -15,7 +15,7 @@
   * Starvation: if a philosopher is not able to eat for a long period of time, the said philosopher may die of starvation.
 
 
-you have two options of how to cleanly exit the program:
+### you have two options of how to cleanly exit the program:
 1) pthread_join() each of them; it works like waitpid() and frees the memory allocated to the thread; this way your main() exits only after each thread has finished working
 2) pthread_detach() each of them; this way you can easily exit the main before each thread has finished working (you should still ensure that each of them exits at some point) and they'll quit automatically
 notice that if you neither detach nor join and exit main(), the program may fall into a deadlock
