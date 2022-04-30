@@ -1,4 +1,4 @@
-# Welcome to the Philosophers wiki!
+# Workflow, scenario and problems
 
 ### Scenario: 
   * **n** philosophers, **n** forks.
