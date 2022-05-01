@@ -21,6 +21,7 @@
 notice that if you neither detach nor join and exit main(), the program may fall into a deadlock
 also be aware that pthread_detach() requires tenderness with memory; it you've passed memory from the stack, not on the heap, and main() has exited (meaning the scope of the variables from the stack is left so they get destroyed and freed), then the threads will segfault
 
-
+### Usefull links
 * [Nice explanation](https://bestofcpp.com/repo/lavrenovamaria-42-philosophers)
 * [Philosophers problem](https://pages.mtu.edu/~shene/NSF-3/e-Book/MUTEX/TM-example-philos-1.html)
+* [philosophers-VM](https://www.notion.so/philosophers-VM-c60be9c836084edfbcd9c07e29b429c4)
